@@ -1,0 +1,17 @@
+{
+  "name": "host-next",
+  "private": true,
+  "scripts": {
+    "dev": "NEXT_PRIVATE_LOCAL_WEBPACK=true next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@module-federation/nextjs-mf": "^8.8.50",
+    "next": "14.2.35",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "typescript": "^5.9.3",
+    "webpack": "^5.104.1"
+  }
+}
